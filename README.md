@@ -50,8 +50,8 @@ Asked for the Monday forecast, the agent names the entries it used, says it only
 | jobs/ | One file per job an agent runs, listing the fields that job reads |
 | checks/field-tests.md | Test questions with the answer the field dictionary gives |
 | CHANGELOG.md | One dated line per change |
-| CLAUDE.md | Claude Code reads this at the start of every session |
-| AGENTS.md | Codex reads this at the start of every session. Same text as CLAUDE.md |
+| CLAUDE.md | One line, @AGENTS.md: Claude Code reads it and loads AGENTS.md |
+| AGENTS.md | The agent rules. Codex reads it directly; Claude Code loads it through CLAUDE.md. Edit rules here |
 | .claude/skills/field-dictionary/ | The skill, where Claude Code looks for it |
 | .agents/skills/field-dictionary/ | The same skill, where Codex looks for it |
 | plugins/crm-field-dictionary/ | The same skill packaged as a plugin, for people who install it without copying this repository |
