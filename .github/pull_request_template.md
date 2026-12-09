@@ -12,5 +12,5 @@ What happened in the team or in a tool that made this change needed.
 - [ ] CHANGELOG.md has a new line with today's date and who approved the change
 - [ ] The Last reviewed date and the version at the top of field-dictionary.md are updated
 - [ ] checks/field-tests.md has the new expected answer
-- [ ] If the skill changed, both copies match
+- [ ] If the skill changed, all three copies match
 - [ ] No credential, token or client data is in this pull request
