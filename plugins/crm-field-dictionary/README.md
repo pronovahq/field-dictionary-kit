@@ -34,7 +34,7 @@ It has three modes, and it picks one from your request:
 
 ## What it runs, sends and fetches
 
-Nothing. The plugin holds instructions only: four Markdown files and an icon. It has no scripts, no hooks and no MCP servers, and it sends no data anywhere.
+Nothing. The plugin holds instructions only, in four Markdown files. It has no scripts, no hooks and no MCP servers, and it sends no data anywhere.
 
 The agent reads your records through the connector you already use. The skill tells it to only read: never create, update or delete a record, and never call a tool that writes. It also tells the agent never to show the names of people or companies, email addresses or phone numbers. When you ask about your own deals, it may show a deal's name next to its record ID.
 

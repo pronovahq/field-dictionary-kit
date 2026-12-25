@@ -13,9 +13,7 @@
         "capabilities": [
           "Read"
         ],
-        "websiteURL": "https://github.com/pronovahq/field-dictionary-kit",
-        "logo": "./assets/icon.png",
-        "composerIcon": "./assets/icon.png"
+        "websiteURL": "https://github.com/pronovahq/field-dictionary-kit"
       }
     }
   }
